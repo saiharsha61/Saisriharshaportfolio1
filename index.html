@@ -3,9 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio of K.S. Sri Harsha, a new age developer and ethical hacker specializing in Python, Java, and cybersecurity.">
-  <meta name="keywords" content="K.S. Sri Harsha, portfolio, developer, ethical hacker, python, java, cybersecurity, full-stack">
-  <title>K.S. Sri Harsha | Developer & Ethical Hacker</title>
+  <title>K.S. Sri Harsha | AI Automation Engineer & Ethical Hacker</title>
+  <meta name="description" content="Portfolio of K.S. Sri Harsha, an AI Automation Engineer and Ethical Hacker specializing in secure automation, PDF data pipelines, and web security.">
+  <meta name="keywords" content="K.S. Sri Harsha, portfolio, developer, ethical hacker, python, java, cybersecurity, full-stack, AI, automation">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://your-domain.com/">
+  <meta property="og:title" content="K.S. Sri Harsha | AI Automation Engineer & Ethical Hacker">
+  <meta property="og:description" content="Portfolio of K.S. Sri Harsha, an AI Automation Engineer and Ethical Hacker specializing in secure automation, PDF data pipelines, and web security.">
+  <meta property="og:image" content="https://your-domain.com/og-image.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://your-domain.com/">
+  <meta property="twitter:title" content="K.S. Sri Harsha | AI Automation Engineer & Ethical Hacker">
+  <meta property="twitter:description" content="Portfolio of K.S. Sri Harsha, an AI Automation Engineer and Ethical Hacker specializing in secure automation, PDF data pipelines, and web security.">
+  <meta property="twitter:image" content="https://your-domain.com/og-image.png">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <link rel="stylesheet" href="style.css?v=1.2">
 </head>
@@ -19,9 +33,10 @@
     <nav class="main-nav">
       <ul>
         <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#certifications">Certifications</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a href="resume.pdf" class="btn btn-resume" target="_blank">Resume</a></li>
@@ -36,19 +51,89 @@
   <main>
     <section id="hero">
       <div class="hero-content">
-        <h1>New Age Developer & Ethical Hacker</h1>
-        <p>Building scalable, secure, and innovative solutions that make an impact.</p>
+        <h1>AI Automation Engineer & Ethical Hacker</h1>
+        <p class="hero-summary">AI automation engineer and ethical hacker specializing in PDF data pipelines and OWASP-driven web security.</p>
       </div>
     </section>
 
     <section id="about">
       <h2>About Me</h2>
-      <p>Hello! I'm K Sai Sri Harsha, a passionate new age developer and ethical hacker with a strong foundation in Python and Java. My expertise spans full-stack web development (HTML, CSS), relational databases (SQL, Oracle), and hands-on cyber defense and offensive security. I'm eager to push the boundaries of digital security and developer experience.</p>
-      <ul>
-        <li><strong>Location:</strong> Hyderabad, India</li>
-        <li><strong>Email:</strong> <a href="mailto:Konthamharsha61@gmail.com">Konthamharsha61@gmail.com</a></li>
-        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/kontham-sai-sri-harsha-105b3225b/" target="_blank" aria-label="K.S. Sri Harsha's LinkedIn Profile">kontham-sai-sri-harsha</a></li>
-      </ul>
+      <p>I build secure, scalable automations and web apps. I specialize in Python-based document processing, Flutter Web, and OWASP-aligned testing. I enjoy turning manual workflows into reliable, measurable pipelines.</p>
+      <p class="contact-bar">
+        <strong>Location:</strong> Hyderabad, India |
+        <strong>Email:</strong> <a href="mailto:Konthamharsha61@gmail.com">Konthamharsha61@gmail.com</a> |
+        <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/kontham-sai-sri-harsha-105b3225b/" target="_blank" aria-label="K.S. Sri Harsha's LinkedIn Profile">kontham-sai-sri-harsha</a>
+      </p>
+    </section>
+
+    <section id="experience">
+      <h2>Professional Experience</h2>
+      <div class="job">
+        <h3>AI Automation Engineer</h3>
+        <p class="date">Oct 2024 – Present</p>
+        <ul>
+          <li>Built Python pipeline to parse claims PDFs and sync to Google Sheets; reduced manual processing time by 70% and input errors by ~40%.</li>
+          <li>Designed FastBots workflows for triaging support requests; improved first-response automation coverage from 0% to 65%.</li>
+          <li>Implemented secure credential handling (OAuth scopes, .env secrets) and logging/monitoring.</li>
+        </ul>
+        <p class="metrics-note"><em>Metrics based on internal benchmarks comparing automated workflows against previous manual processes.</em></p>
+      </div>
+      <div class="job">
+        <h3>Cyber Security Intern</h3>
+        <p class="date">May 2024 – Sept 2024</p>
+        <ul>
+          <li>Performed web app testing focusing on OWASP Top 10: SQLi, XSS, auth flaws.</li>
+          <li>Used Burp Suite, sqlmap, nmap, Wireshark; documented PoCs and remediation guidance; retested fixes.</li>
+          <li>Delivered reports with severity, exploit steps, and code-level mitigations (parameterized queries, CSP, input validation).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Highlighted Projects</h2>
+      <div class="project-filters">
+        <button class="filter-btn is-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+        <button class="filter-btn" data-filter="flutter">Flutter</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="security">Security</button>
+      </div>
+      <div class="projects-grid">
+        <div class="project" data-category="flutter web">
+          <h3>Flutter WebApp: Chatbot & Gesture Recognition</h3>
+          <div class="tech-stack"><i class="fab fa-flutter"></i> Flutter | <i class="fab fa-js-square"></i> Dart | <i class="fas fa-robot"></i> NLP</div>
+          <p>Features: intent-based chatbot; hand-gesture navigation for accessibility; session persistence.</p>
+          <p>Result: +20% user engagement in pilot.</p>
+          <a href="#contact" class="btn">Request demo</a>
+        </div>
+        <div class="project" data-category="python">
+          <h3>PDF Automation Script</h3>
+          <div class="tech-stack"><i class="fab fa-python"></i> Python | <i class="fas fa-file-pdf"></i> PyPDF2 | <i class="fab fa-google-drive"></i> Google Sheets API</div>
+          <p>Features: field extraction, validation, audit logs, idempotent updates.</p>
+          <p>Result: 70% time savings.</p>
+          <a href="#contact" class="btn">Request demo</a>
+        </div>
+        <div class="project" data-category="python security">
+            <h3>Vulnerability Scanner</h3>
+            <div class="tech-stack"><i class="fab fa-python"></i> Python | <i class="fas fa-shield-alt"></i> Security</div>
+            <p>Developed a custom vulnerability scanner in Python using the requests and BeautifulSoup libraries to identify common web application vulnerabilities like SQL Injection and XSS on a target website.</p>
+            <a href="#contact" class="btn">Request demo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="security">
+      <h2>Security Portfolio</h2>
+      <div class="security-writeup">
+        <h3>Lab Write-up: SQL Injection Exploitation and Mitigation</h3>
+        <p>A detailed analysis of a blind SQL injection vulnerability, from initial discovery to full exploitation and remediation. This write-up includes code samples for the vulnerable endpoint and the secure, parameterized query alternative.</p>
+        <a href="#" class="btn-link">Read more...</a>
+      </div>
+      <div class="security-writeup">
+        <h3>Lab Write-up: XSS Filter Bypass Techniques</h3>
+        <p>An exploration of common XSS filter bypasses, demonstrating how to evade naive sanitization to execute scripts. The post covers mitigation strategies using Content Security Policy (CSP) and context-aware output encoding.</p>
+        <a href="#" class="btn-link">Read more...</a>
+      </div>
     </section>
 
     <section id="skills">
@@ -72,7 +157,7 @@
         </div>
         <div class="skill-category">
           <h3>Cybersecurity Tools</h3>
-          <ul><li>Wireshark</li><li>SQLMap</li><li>Burp Suite</li><li>Nmap</li></ul>
+          <ul><li>Wireshark</li><li>sqlmap</li><li>Burp Suite</li><li>Nmap</li></ul>
         </div>
         <div class="skill-category">
           <h3>Security Concepts</h3>
@@ -81,69 +166,29 @@
       </div>
     </section>
 
-    <section id="experience">
-      <h2>Professional Experience</h2>
-      <div class="job">
-        <h3>AI Automation Engineer</h3>
-        <p class="date">Oct 2024 – Present</p>
-        <ul>
-          <li>Designed & optimized AI workflows on FastBots, elevating automation quality.</li>
-          <li>Developed Python automation for PDF claim document processing, saving 70% in manual effort.</li>
-          <li>Enhanced business processes with secure, scalable AI-powered solutions.</li>
-        </ul>
-      </div>
-      <div class="job">
-        <h3>Cyber Security Intern</h3>
-        <p class="date">May 2024 – Sept 2024</p>
-        <ul>
-          <li>Conducted penetration tests with SQLMap, XSSer, and analyzed network traffic with Wireshark.</li>
-          <li>Identified & exploited SQL Injection, XSS, and documented results for secure coding practices.</li>
-          <li>Focused on OWASP Top 10 and input sanitization vulnerabilities.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="projects">
-      <h2>Highlighted Projects</h2>
-      <div class="project">
-        <h3>Flutter WebApp: Chatbot & Gesture Recognition</h3>
-        <p>Developed an interactive web app using Flutter and Dart. Integrated a chatbot for user interaction and gesture recognition for accessibility. Achieved a 20% increase in user engagement.</p>
-        <a href="#contact" class="btn">Contact for demo</a>
-      </div>
-      <div class="project">
-        <h3>PDF Automation Script</h3>
-        <p>Built a robust automation tool in Python to parse and extract data from PDF documents using PyPDF2 and pandas. Integrated with the Google Sheets API to populate spreadsheets, reducing claims processing time by 70%.</p>
-        <a href="#contact" class="btn">Contact for demo</a>
-      </div>
-    </section>
-
     <section id="certifications">
       <h2>Certifications & Achievements</h2>
       <div class="certification">
-        <h3>Cybersecurity Essentials – Accemmegrade</h3>
+        <h3>Cybersecurity Essentials – Accredited Grade</h3>
         <p>Gained a solid foundation in secure coding, OWASP Top 10, and penetration testing techniques. (Sept 2024)</p>
       </div>
     </section>
 
     <section id="contact">
-      <h2>Contact Me</h2>
-      <form class="contact-form" action="https://formspree.io/f/your_form_id" method="POST">
-        <label for="name" class="sr-only">Your Name</label>
-        <input type="text" id="name" name="name" placeholder="Your Name" required>
-        
-        <label for="email" class="sr-only">Your Email</label>
-        <input type="email" id="email" name="email" placeholder="Your Email" required>
-        
-        <label for="message" class="sr-only">Your Message</label>
-        <textarea id="message" name="message" placeholder="Your Message" rows="6" required></textarea>
-        
-        <button type="submit" class="btn">Send Message</button>
-      </form>
+        <h2>Contact Me</h2>
+        <p>I'm open to full-time roles and freelance security automation projects.</p>
+        <a href="mailto:Konthamharsha61@gmail.com?subject=Project%20Inquiry" class="btn btn-contact">Hire Me / Inquire</a>
     </section>
   </main>
 
   <footer>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/kontham-sai-sri-harsha-105b3225b/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/your_github_username" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://twitter.com/your_twitter_username" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+    </div>
     <p>&copy; 2025 K Sai Sri Harsha | FULL STACK DEVELOPER & Ethical Hacker</p>
+    <p class="disclaimer">All security testing conducted on authorized systems only. I support responsible disclosure.</p>
   </footer>
 
   <script src="script.js"></script>
