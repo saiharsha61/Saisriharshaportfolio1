@@ -51,7 +51,7 @@ body {
 }
 
 .main-header {
-  position: fixed;
+  position: sticky;
   top: 0;
   left: 0;
   width: 100%;
@@ -229,6 +229,26 @@ h1 {
   text-shadow: 0 0 15px var(--accent-color);
 }
 
+.hero-summary {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-bar {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.metrics-note {
+  font-size: 0.9em;
+  font-style: italic;
+  margin-top: 1rem;
+  color: var(--secondary-color);
+}
+
 h2 {
   font-size: 2.2rem;
   border-bottom: 2px solid var(--primary-color);
@@ -295,6 +315,51 @@ ul {
   transform: scale(0.9);
   opacity: 0;
   display: none;
+}
+
+.tech-stack {
+  margin: 0.5rem 0;
+  color: var(--secondary-color);
+}
+
+.tech-stack i {
+  margin-right: 0.25rem;
+}
+
+#contact {
+  text-align: center;
+}
+
+.btn-contact {
+  margin-top: 1rem;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+}
+
+.security-writeup {
+  margin-bottom: 2rem;
+  border-left: 3px solid var(--primary-color);
+  padding-left: 1.5rem;
+}
+
+.security-writeup h3 {
+  color: var(--secondary-color);
+}
+
+.btn-link {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-link:hover {
+  text-decoration: underline;
+}
+
+.disclaimer {
+  font-size: 0.8rem;
+  color: #aaa;
+  margin-top: 1rem;
 }
 
 .btn {
